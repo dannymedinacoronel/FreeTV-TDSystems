@@ -15,6 +15,10 @@ Este proyecto parte de **[tv-home](https://github.com/mihirgupta0900/tv-home)**,
 
 Gracias a Mihir Gupta por el proyecto original, publicado con licencia MIT: consulta su aviso en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
+## Licencia
+
+FreeTV-TDSystems se distribuye con licencia [GPL-3.0](LICENSE): puedes usarlo y modificarlo, pero si publicas una versión modificada debe seguir siendo de código abierto con la misma licencia. Las partes que vienen de tv-home mantienen su licencia MIT original.
+
 > Proyecto independiente y no oficial. TD Systems, Changhong y Android TV son marcas de sus respectivos propietarios. La compatibilidad depende del modelo y de la versión de Android TV; puede funcionar en otras teles con Homwee, pero solo está probado en un TD Systems.
 
 ## Capturas
