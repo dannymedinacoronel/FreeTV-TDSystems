@@ -1,14 +1,14 @@
 # freeTV_TCL
 
-Versión adaptada y optimizada de [tv-home](https://github.com/mihirgupta0900/tv-home) para **televisores TCL con Android TV**, probada en un televisor TCL real. Funciona desde Windows mediante ADB inalámbrico e incluye un menú en español para instalar un launcher alternativo estilo Apple TV, ajustar animaciones, gestionar aplicaciones y crear un diagnóstico.
+Versión adaptada y optimizada de [tv-home](https://github.com/mihirgupta0900/tv-home) para **televisores con Android TV y sistema Homwee**, probada en un **TD Systems Android TV** (fabricado por Changhong, Android 14, 1 GB de RAM). Funciona desde Windows mediante ADB inalámbrico e incluye un menú en español para instalar un launcher alternativo estilo Apple TV, ajustar animaciones, gestionar aplicaciones y crear un diagnóstico.
 
 ## Origen y qué cambia
 
-Este proyecto parte de **[tv-home](https://github.com/mihirgupta0900/tv-home)**, de Mihir Gupta, que limpia un Android TV lento y le pone una pantalla de inicio rápida y minimalista. FreeTV-TCL lo adapta y lo optimiza para los televisores TCL:
+Este proyecto parte de **[tv-home](https://github.com/mihirgupta0900/tv-home)**, de Mihir Gupta, que limpia un Android TV lento y le pone una pantalla de inicio rápida y minimalista. FreeTV-TCL lo adapta y lo optimiza para teles con poca memoria y la capa Homwee del fabricante:
 
 - **Windows y en español:** un lanzador `.bat` y un script de PowerShell con menú guiado, sin tener que escribir comandos.
-- **Limpieza ajustada a TCL:** lista de paquetes revisada para las apps del fabricante (Homwee), publicidad y telemetría que traen estas teles.
-- **Probado en una tele TCL real:** cada paso se ha comprobado en el televisor antes de publicarlo.
+- **Limpieza ajustada al fabricante:** lista de paquetes revisada para las apps de Homwee, la publicidad y la telemetría que traen estas teles.
+- **Probado en una tele real:** un TD Systems Android TV (Changhong, Android 14, 1 GB de RAM, chip MediaTek), justo el tipo de tele lenta que más lo nota.
 - **Reversible:** guarda una copia del estado antes de tocar nada y tiene la opción **Deshacer cambios**.
 - **Diagnóstico:** crea un informe local para ayudar a resolver problemas.
 
