@@ -1,6 +1,18 @@
 # freeTV_TCL
 
-Herramienta comunitaria para Windows que ayuda a configurar y optimizar algunos televisores TCL con Android TV mediante ADB inalámbrico. Incluye un menú en español para instalar un launcher alternativo, ajustar animaciones, gestionar aplicaciones y crear un diagnóstico.
+Versión adaptada y optimizada de [tv-home](https://github.com/mihirgupta0900/tv-home) para **televisores TCL con Android TV**, probada en un televisor TCL real. Funciona desde Windows mediante ADB inalámbrico e incluye un menú en español para instalar un launcher alternativo estilo Apple TV, ajustar animaciones, gestionar aplicaciones y crear un diagnóstico.
+
+## Origen y qué cambia
+
+Este proyecto parte de **[tv-home](https://github.com/mihirgupta0900/tv-home)**, de Mihir Gupta, que limpia un Android TV lento y le pone una pantalla de inicio rápida y minimalista. FreeTV-TCL lo adapta y lo optimiza para los televisores TCL:
+
+- **Windows y en español:** un lanzador `.bat` y un script de PowerShell con menú guiado, sin tener que escribir comandos.
+- **Limpieza ajustada a TCL:** lista de paquetes revisada para las apps del fabricante (Homwee), publicidad y telemetría que traen estas teles.
+- **Probado en una tele TCL real:** cada paso se ha comprobado en el televisor antes de publicarlo.
+- **Reversible:** guarda una copia del estado antes de tocar nada y tiene la opción **Deshacer cambios**.
+- **Diagnóstico:** crea un informe local para ayudar a resolver problemas.
+
+Gracias a Mihir Gupta por el proyecto original.
 
 > Proyecto independiente y no oficial. TCL y Android TV son marcas de sus respectivos propietarios. La compatibilidad depende del modelo y de la versión de Android TV; no se garantiza para todos los televisores TCL ni para modelos con Roku TV.
 
@@ -57,4 +69,4 @@ El programa guarda localmente la dirección de la tele, el estado previo, los re
 
 TCL Android TV, optimizar tele TCL lenta, ADB inalámbrico para Android TV, configurar TCL desde Windows, launcher alternativo para Android TV, salvapantallas Android TV y diagnóstico ADB.
 
-El desarrollador no se hace cargo de los depesperfectos que pueda ocasionar el software.
+El desarrollador no se hace cargo de los desperfectos que pueda ocasionar el software.
