@@ -8,7 +8,8 @@ Este proyecto parte de **[tv-home](https://github.com/mihirgupta0900/tv-home)**,
 
 - **Windows y en español:** un lanzador `.bat` y un script de PowerShell con menú guiado, sin tener que escribir comandos.
 - **Limpieza ajustada al fabricante:** lista de paquetes revisada para las apps de Homwee, la publicidad y la telemetría que traen estas teles.
-- **Probado en una tele real:** un TD Systems Android TV (Changhong, Android 14, 1 GB de RAM, chip MediaTek), justo el tipo de tele lenta que más lo nota.
+- **Probado en un modelo nuevo:** el proyecto original solo se había probado en una TCL Google TV (Android 11, 2 GB de RAM). FreeTV-TCL se ha probado en un **TD Systems Android TV** (Changhong, Android 14, 1 GB de RAM, chip MediaTek): con la mitad de memoria, justo el tipo de tele lenta que más lo nota.
+- **Launcher arreglado para Android 14:** el inicio original se cerraba al abrirse en esta tele; se recompiló el APK hasta que funcionó.
 - **Reversible:** guarda una copia del estado antes de tocar nada y tiene la opción **Deshacer cambios**.
 - **Diagnóstico:** crea un informe local para ayudar a resolver problemas.
 
