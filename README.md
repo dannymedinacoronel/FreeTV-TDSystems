@@ -1,21 +1,21 @@
-# freeTV_TCL
+# FreeTV-TDSystems
 
 Versión adaptada y optimizada de [tv-home](https://github.com/mihirgupta0900/tv-home) para **televisores con Android TV y sistema Homwee**, probada en un **TD Systems Android TV** (fabricado por Changhong, Android 14, 1 GB de RAM). Funciona desde Windows mediante ADB inalámbrico e incluye un menú en español para instalar un launcher alternativo estilo Apple TV, ajustar animaciones, gestionar aplicaciones y crear un diagnóstico.
 
 ## Origen y qué cambia
 
-Este proyecto parte de **[tv-home](https://github.com/mihirgupta0900/tv-home)**, de Mihir Gupta, que limpia un Android TV lento y le pone una pantalla de inicio rápida y minimalista. FreeTV-TCL lo adapta y lo optimiza para teles con poca memoria y la capa Homwee del fabricante:
+Este proyecto parte de **[tv-home](https://github.com/mihirgupta0900/tv-home)**, de Mihir Gupta, que limpia un Android TV lento y le pone una pantalla de inicio rápida y minimalista. FreeTV-TDSystems lo adapta y lo optimiza para teles con poca memoria y la capa Homwee del fabricante:
 
 - **Windows y en español:** un lanzador `.bat` y un script de PowerShell con menú guiado, sin tener que escribir comandos.
 - **Limpieza ajustada al fabricante:** lista de paquetes revisada para las apps de Homwee, la publicidad y la telemetría que traen estas teles.
-- **Probado en un modelo nuevo:** el proyecto original solo se había probado en una TCL Google TV (Android 11, 2 GB de RAM). FreeTV-TCL se ha probado en un **TD Systems Android TV** (Changhong, Android 14, 1 GB de RAM, chip MediaTek): con la mitad de memoria, justo el tipo de tele lenta que más lo nota.
+- **Probado en un modelo nuevo:** el proyecto original solo se había probado en una TCL Google TV (Android 11, 2 GB de RAM). FreeTV-TDSystems se ha probado en un **TD Systems Android TV** (Changhong, Android 14, 1 GB de RAM, chip MediaTek): con la mitad de memoria, justo el tipo de tele lenta que más lo nota.
 - **Launcher arreglado para Android 14:** el inicio original se cerraba al abrirse en esta tele; se recompiló el APK hasta que funcionó.
 - **Reversible:** guarda una copia del estado antes de tocar nada y tiene la opción **Deshacer cambios**.
 - **Diagnóstico:** crea un informe local para ayudar a resolver problemas.
 
 Gracias a Mihir Gupta por el proyecto original.
 
-> Proyecto independiente y no oficial. TCL y Android TV son marcas de sus respectivos propietarios. La compatibilidad depende del modelo y de la versión de Android TV; no se garantiza para todos los televisores TCL ni para modelos con Roku TV.
+> Proyecto independiente y no oficial. TD Systems, Changhong y Android TV son marcas de sus respectivos propietarios. La compatibilidad depende del modelo y de la versión de Android TV; puede funcionar en otras teles con Homwee, pero solo está probado en un TD Systems.
 
 ## Capturas
 
@@ -45,7 +45,7 @@ El nombre de la red doméstica se ocultó en ambas imágenes.
 ## Requisitos
 
 - Windows 10 u 11 y Windows PowerShell.
-- Televisor TCL con Android TV y la opción **Depuración inalámbrica** disponible.
+- Televisor TD Systems (u otro con Android TV y Homwee) con la opción **Depuración inalámbrica** disponible.
 - PC y televisor conectados a la misma red local.
 - Conexión a Internet para descargar Android Platform Tools de Google y los fondos de Wikimedia Commons.
 
@@ -68,6 +68,6 @@ El programa guarda localmente la dirección de la tele, el estado previo, los re
 
 ## Palabras clave
 
-TCL Android TV, optimizar tele TCL lenta, ADB inalámbrico para Android TV, configurar TCL desde Windows, launcher alternativo para Android TV, salvapantallas Android TV y diagnóstico ADB.
+TD Systems Android TV, Changhong Android TV, optimizar tele TD Systems lenta, ADB inalámbrico para Android TV, configurar TD Systems desde Windows, launcher alternativo para Android TV, salvapantallas Android TV y diagnóstico ADB.
 
 El desarrollador no se hace cargo de los desperfectos que pueda ocasionar el software.
