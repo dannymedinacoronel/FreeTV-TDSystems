@@ -13,7 +13,7 @@ Este proyecto parte de **[tv-home](https://github.com/mihirgupta0900/tv-home)**,
 - **Reversible:** guarda una copia del estado antes de tocar nada y tiene la opción **Deshacer cambios**.
 - **Diagnóstico:** crea un informe local para ayudar a resolver problemas.
 
-Gracias a Mihir Gupta por el proyecto original.
+Gracias a Mihir Gupta por el proyecto original, publicado con licencia MIT: consulta su aviso en [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 > Proyecto independiente y no oficial. TD Systems, Changhong y Android TV son marcas de sus respectivos propietarios. La compatibilidad depende del modelo y de la versión de Android TV; puede funcionar en otras teles con Homwee, pero solo está probado en un TD Systems.
 
